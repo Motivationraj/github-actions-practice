@@ -12,7 +12,7 @@ jobs:
   say-hello:
 # Creates an Ephermal  Container with  Ubuntu running
     runs-on: ubuntu-latest
-# That epharmal container will have steps to execute, hence name those steps and use run: run has the command
+# That ephermal container will have steps to execute, hence name those steps and use run: run has the command
   steps:
     - name: Say hello to everyone
     run: echo "Hello Dosto"
