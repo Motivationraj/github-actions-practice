@@ -10,3 +10,6 @@ jobs:
   steps:
     - name: Checkout the clone
       uses: actions/checkout@v7 
+
+    - name: Check the files for linting
+      run: ruff check .
